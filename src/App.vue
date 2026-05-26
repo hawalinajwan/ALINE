@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 <script setup>
 import HelloWorld from './components/HelloWorld.vue'
 </script>
@@ -12,6 +13,12 @@ import HelloWorld from './components/HelloWorld.vue'
     </a>
   </div>
   <HelloWorld msg="Vite + Vue" />
+=======
+<template>
+  <main class="app-shell">
+    ALINE
+  </main>
+>>>>>>> Stashed changes
 </template>
 
 <style scoped>
