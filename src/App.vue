@@ -1,7 +1,5 @@
-<script setup>
-import HelloWorld from "./components/HelloWorld.vue";
-</script>
-
 <template>
-  <HelloWorld msg="Coming soon! - Tahap Implementation" />
+  <main class="app-shell">
+    ALINE
+  </main>
 </template>
